@@ -1,1 +1,0 @@
-# ashwin_academy
